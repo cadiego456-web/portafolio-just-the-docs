@@ -21,8 +21,15 @@ nav_order: 2
     <span class="practice-link">VER PROYECTO →</span>
   </a>
 
-  <div class="practice-card">
+  <a class="practice-card" href="{{ site.baseurl }}/maquina-cnc.html">
     <span class="practice-number">03 / MECATRÓNICA</span>
+    <h2>MAQUINA CNC</h2>
+    <p>Prototipo con motores NEMA 17, estructura de aluminio, bandas y control con Arduino.</p>
+    <span class="practice-link">VER PROYECTO →</span>
+  </a>
+
+  <div class="practice-card">
+    <span class="practice-number">04 / MECATRÓNICA</span>
     <h2>Próximamente</h2>
     <p>Espacio para agregar más proyectos de electrónica, programación, robótica y automatización.</p>
   </div>

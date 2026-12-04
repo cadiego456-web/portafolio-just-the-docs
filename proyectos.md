@@ -28,8 +28,15 @@ nav_order: 2
     <span class="practice-link">VER PROYECTO →</span>
   </a>
 
+  <a class="practice-card" href="{{ site.baseurl }}/impresion-3d.html">
+    <span class="practice-number">04 / FABRICACIÓN DIGITAL</span>
+    <h2>IMPRESION 3D</h2>
+    <p>Figuras impresas de Charmander y Pikachu móvil, con registro de impresora Creality.</p>
+    <span class="practice-link">VER PROYECTO →</span>
+  </a>
+
   <div class="practice-card">
-    <span class="practice-number">04 / MECATRÓNICA</span>
+    <span class="practice-number">05 / MECATRÓNICA</span>
     <h2>Próximamente</h2>
     <p>Espacio para agregar más proyectos de electrónica, programación, robótica y automatización.</p>
   </div>

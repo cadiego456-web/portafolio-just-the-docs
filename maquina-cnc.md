@@ -20,7 +20,7 @@ nav_order: 4
 .cnc-material h3{margin:.2rem 0;color:#eff7fa;font-size:1.02rem}
 .cnc-video{overflow:hidden;margin:1rem 0 1.8rem;border:1px solid #2d5363;border-radius:16px;background:#08121a;box-shadow:0 14px 34px rgba(0,0,0,.2)}
 .cnc-video video{display:block;width:100%;max-height:620px;background:#05090d}
-.cnc-video-caption{padding:.85rem 1rem;color:#c4d3dc;font-size:.9rem}
+.cnc-video-caption{padding:.85rem 1rem;color:#c4d3dc;font-size:.9rem}\n.cnc-gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1rem;margin:1.2rem 0 1.8rem}\n.cnc-gallery figure{overflow:hidden;margin:0;border:1px solid #294252;border-radius:14px;background:#101c28;box-shadow:0 10px 26px rgba(0,0,0,.16)}\n.cnc-gallery img{display:block;width:100%;height:300px;object-fit:contain;background:#080e14}\n.cnc-gallery figcaption{padding:.9rem 1rem;color:#c4d3dc;line-height:1.55}\n.cnc-gallery figcaption strong{display:block;margin-bottom:.25rem;color:#f0f7fa}
 .cnc-flow{overflow-x:auto;margin:1.2rem 0 1.8rem;padding:1.2rem;border:1px solid #294252;border-radius:14px;background:#101c28}
 .cnc-flow svg{display:block;min-width:680px;width:100%;height:auto}
 .cnc-note{padding:1rem 1.2rem;border-left:4px solid #52d6c4;border-radius:0 10px 10px 0;background:#132630;color:#d6e7eb}
@@ -87,6 +87,37 @@ nav_order: 4
 2. La **shield** organiza las conexiones con los drivers.
 3. Los **drivers** accionan los motores NEMA 17.
 4. Las **bandas** transmiten el giro para desplazar los ejes.
+
+## Galería del proyecto
+
+Las fotografías muestran el prototipo desde distintos ángulos, el sistema de control y una prueba de trazado.
+
+<div class="cnc-gallery">
+  <figure>
+    <img src="{{ site.baseurl }}/assets/maquina-cnc-control.jpg" alt="Placa shield CNC con drivers conectados y cableado de control" loading="lazy">
+    <figcaption><strong>Electrónica de control</strong>Shield CNC con drivers para motores y conexiones de cableado.</figcaption>
+  </figure>
+  <figure>
+    <img src="{{ site.baseurl }}/assets/maquina-cnc-frontal.jpg" alt="Vista frontal de la máquina CNC con estructura de aluminio, eje vertical y cama MDF" loading="lazy">
+    <figcaption><strong>Estructura y ejes</strong>Vista frontal del bastidor de aluminio, el soporte del eje vertical y la superficie de MDF.</figcaption>
+  </figure>
+  <figure>
+    <img src="{{ site.baseurl }}/assets/maquina-cnc-armado.jpg" alt="Montaje del prototipo CNC y conexiones durante el armado en el taller" loading="lazy">
+    <figcaption><strong>Armado del prototipo</strong>Montaje y revisión de las conexiones durante el trabajo en el taller.</figcaption>
+  </figure>
+  <figure>
+    <img src="{{ site.baseurl }}/assets/maquina-cnc-vista-general.jpg" alt="Vista general de la máquina CNC en el espacio de trabajo junto a su modelo CAD" loading="lazy">
+    <figcaption><strong>Vista general</strong>Prototipo en el espacio de trabajo; en la laptop se observa el modelo CAD.</figcaption>
+  </figure>
+  <figure>
+    <img src="{{ site.baseurl }}/assets/maquina-cnc-prueba.jpg" alt="Prueba de trazado con lápiz sobre la mesa de trabajo de la máquina CNC" loading="lazy">
+    <figcaption><strong>Prueba de trazado</strong>Un lápiz sujeto al eje permite observar el desplazamiento y trazar figuras sobre la mesa.</figcaption>
+  </figure>
+  <figure>
+    <img src="{{ site.baseurl }}/assets/maquina-cnc-componentes.jpg" alt="Componentes mecánicos y perfiles de aluminio preparados para el ensamble CNC" loading="lazy">
+    <figcaption><strong>Componentes mecánicos</strong>Perfiles y piezas del mecanismo durante la etapa de ensamble.</figcaption>
+  </figure>
+</div>
 
 ## Video del prototipo
 
